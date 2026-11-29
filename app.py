@@ -19,7 +19,7 @@ INPUTS = [
 
 st.set_page_config(page_title="Diabetes Prediction", layout="centered")
 st.title("Diabetes Prediction")
-st.caption("Linear SVM · Pima Indians Diabetes dataset")
+st.caption("Random Forest · Pima Indians Diabetes dataset")
 st.info("Educational demo only. Use sample data. Do not use this result for medical decisions.")
 
 
