@@ -8,14 +8,14 @@ from model import FEATURES, ZERO_AS_MISSING, prepare, train
 
 DATASET = Path(__file__).with_name("diabetes.csv")
 INPUTS = [
-    ("♙", "Pregnancies", 5, 0, 1),
-    ("♧", "Glucose (mg/dL)", 166, 0, 1),
-    ("♥", "Blood Pressure (mmHg)", 72, 0, 1),
-    ("⌁", "Skinfold Thickness (mm)", 19, 0, 1),
-    ("✎", "Insulin (µU/mL)", 175, 0, 1),
-    ("▣", "BMI (kg/m²)", 25.8, 0.0, 0.1),
-    ("⚿", "Diabetes Pedigree Function", 0.587, 0.0, 0.001),
-    ("▤", "Age (years)", 51, 21, 1),
+    ("Pregnancies", 2, 0, 1),
+    ("2-hour plasma glucose (mg/dL)", 197, 0, 1),
+    ("Diastolic blood pressure (mmHg)", 70, 0, 1),
+    ("Triceps skinfold thickness (mm)", 45, 0, 1),
+    ("2-hour serum insulin (µU/mL)", 543, 0, 1),
+    ("BMI (kg/m²)", 30.5, 0.0, 0.1),
+    ("Diabetes Pedigree Function", 0.158, 0.0, 0.001),
+    ("Age (years)", 53, 0, 1),
 ]
 BENCHMARK = [
     ("Logistic Regression", "71.43%", "60.87%", "51.85%", "56.00%"),
