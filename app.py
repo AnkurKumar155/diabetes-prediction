@@ -7,16 +7,18 @@ import streamlit as st
 from model import FEATURES, ZERO_AS_MISSING, prepare, train
 
 DATASET = Path(__file__).with_name("diabetes.csv")
+
 INPUTS = [
-    ("Pregnancies", 2, 0, 1),
-    ("2-hour plasma glucose (mg/dL)", 197, 0, 1),
-    ("Diastolic blood pressure (mmHg)", 70, 0, 1),
-    ("Triceps skinfold thickness (mm)", 45, 0, 1),
-    ("2-hour serum insulin (µU/mL)", 543, 0, 1),
-    ("BMI (kg/m²)", 30.5, 0.0, 0.1),
-    ("Diabetes Pedigree Function", 0.158, 0.0, 0.001),
-    ("Age (years)", 53, 0, 1),
+    ("♟", "Pregnancies", 2, 0, 1),
+    ("♧", "Glucose (mg/dL)", 197, 0, 1),
+    ("♥", "Blood Pressure (mmHg)", 70, 0, 1),
+    ("⌁", "Skinfold Thickness (mm)", 45, 0, 1),
+    ("✎", "Insulin (µU/mL)", 543, 0, 1),
+    ("▣", "BMI (kg/m²)", 30.5, 0.0, 0.1),
+    ("⚿", "Diabetes Pedigree Function", 0.158, 0.0, 0.001),
+    ("▤", "Age (years)", 53, 21, 1),
 ]
+
 BENCHMARK = [
     ("Logistic Regression", "71.43%", "60.87%", "51.85%", "56.00%"),
     ("Decision Tree", "75.32%", "68.18%", "55.56%", "61.22%"),
